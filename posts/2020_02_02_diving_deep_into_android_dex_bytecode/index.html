@@ -85,7 +85,7 @@ But one thing about analyzing such bytecode is that actually it won’t be run o
 <p>previously for creating .dex file dex tool was used, now it is replaced with d8 <a href="https://developer.android.com/studio/command-line/d8">tool</a>.</p>
 </li>
 <li>
-<p>also now we have r8 <a href="https://r8.googlesource.com/r8/+/master/README.md">tool </a>which adds additional optimizations to d8.</p>
+<p>also now we have r8 <a href="https://r8.googlesource.com/r8/&#43;/master/README.md">tool </a>which adds additional optimizations to d8.</p>
 </li>
 </ul>
 <p>So, as you can see from the compilation start till the time when we have our dex file there are quite a lot of tools which can work: kotlinc, javac, r8.</p>
@@ -102,7 +102,7 @@ Here we’ll go through some practical guide on how to get used to new tools and
 <h3 id="java">Java</h3>
 <p>In order to run our dex-tools we’ll need to have Java setup. Choose any you’ll get comfortable with and add it to your system paths.</p>
 <h3 id="d8r8">D8/R8</h3>
-<p>Next we download D8/R8 sources from its repository (see instructions following the <a href="https://r8.googlesource.com/r8/+/master/README.md">link</a>) and build.</p>
+<p>Next we download D8/R8 sources from its repository (see instructions following the <a href="https://r8.googlesource.com/r8/&#43;/master/README.md">link</a>) and build.</p>
 <blockquote>
 <p><strong>NOTE</strong>: do not forget that R8 depends on the <a href="https://www.chromium.org/developers/how-tos/install-depot-tools">depot_tools</a>, which you should download and add to your system paths before proceed.
 Also to build D8/R8 you’ll need then to execute: “tools/gradle.py d8 r8&quot;.
