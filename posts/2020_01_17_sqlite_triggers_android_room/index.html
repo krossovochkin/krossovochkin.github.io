@@ -318,7 +318,7 @@ E/TEST_DB: log: OrderInsertedLog(id=2, timestamp=2020-01-03 08:20:01, payload=2 
 </span></span><span class="line"><span class="cl">    <span class="p">}</span>
 </span></span></code></pre></div><p>After we execute the program, we’ll see that nothing will be changed so far. First, our program inserts values into data table, then our trigger writes into log, after that we start the Flow from log table and receive new values.</p>
 <p>Let’s look at how inside all this is implemented.
-When we look at the implementation of the LogDao#read we see that it uses CoroutinesRoom.createFlow method (<a href="https://android.googlesource.com/platform/frameworks/support/&#43;/refs/heads/androidx-master-dev/room/ktx/src/main/java/androidx/room/CoroutinesRoom.kt">source code</a>).
+When we look at the implementation of the LogDao#read we see that it uses CoroutinesRoom.createFlow method (<a href="https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-master-dev/room/ktx/src/main/java/androidx/room/CoroutinesRoom.kt">source code</a>).
 Here is short snippet of how this method looks like:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-kotlin" data-lang="kotlin"><span class="line"><span class="cl"><span class="nd">@JvmStatic</span>
 </span></span><span class="line"><span class="cl"><span class="k">fun</span> <span class="p">&lt;</span><span class="nc">R</span><span class="p">&gt;</span> <span class="nf">createFlow</span><span class="p">(</span>
@@ -358,7 +358,7 @@ Here is short snippet of how this method looks like:</p>
 <blockquote>
 <p>NOTE: one can see that InvalidattionTracker.Observer is created for some particular tables. When these tables are changed — observer will be triggered.</p>
 </blockquote>
-<p>If we go to InvalidationTracker <a href="https://android.googlesource.com/platform/frameworks/support/&#43;/refs/heads/androidx-master-dev/room/runtime/src/main/java/androidx/room/InvalidationTracker.java">sources </a>we’ll see that it is actually not that small class. Here I’ll highlight main things for understanding what it is and how it works.</p>
+<p>If we go to InvalidationTracker <a href="https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-master-dev/room/runtime/src/main/java/androidx/room/InvalidationTracker.java">sources </a>we’ll see that it is actually not that small class. Here I’ll highlight main things for understanding what it is and how it works.</p>
 <p>First thing is that tracker creates its own utility temp table in database for writing there all the changes made in tables:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-java" data-lang="java"><span class="line"><span class="cl"><span class="kd">private</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">CREATE_TRACKING_TABLE_SQL</span><span class="w"> </span><span class="o">=</span><span class="w"> 
 </span></span></span><span class="line"><span class="cl"><span class="w">    </span><span class="s">&#34;CREATE TEMP TABLE &#34;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">UPDATE_TABLE_NAME</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s">&#34;(&#34;</span><span class="w"> 

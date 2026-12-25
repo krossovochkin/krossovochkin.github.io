@@ -125,10 +125,10 @@ This means that we might either send some action inside the Message (using callb
 The usage is pretty straightforward, e.g. if we want to obtain Message with what and some custom obj, then we’ll write:</p>
 <pre><code>val msg = Message.obtain(handler, what, object)
 </code></pre>
-<p>More information on Message class one can find in the source code <a href="https://cs.android.com/android/platform/superproject/&#43;/master:frameworks/base/core/java/android/os/Message.java?q=Message">here</a>.</p>
+<p>More information on Message class one can find in the source code <a href="https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/os/Message.java?q=Message">here</a>.</p>
 <h3 id="messagequeue">MessageQueue</h3>
 <p>MessageQueue as name states is just a queue of messages. This is exactly the implementation of a queue where Handler puts events onto and which Looper is draining.</p>
-<p>There is not much interest in this for now, but if you’re curious you can look at the source code <a href="https://cs.android.com/android/platform/superproject/&#43;/master:frameworks/base/core/java/android/os/MessageQueue.java">here</a>.</p>
+<p>There is not much interest in this for now, but if you’re curious you can look at the source code <a href="https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/os/MessageQueue.java">here</a>.</p>
 <h3 id="looper">Looper</h3>
 <p>Looper is a class that runs message loop for some thread. In Java we have threads, in which we might do some useful work. Initially threads don’t have an event loop capabilities, but we can add this capabilities via attaching Looper to them.</p>
 <p>Looper has two main methods: prepare and loop. The first method prepare — inits thread and attaches Looper to it. The second method loop starts event loop.</p>
@@ -180,10 +180,10 @@ Also there is a way to directly post Runnable without first creating explicit me
 <p>When messages will be ready they will be sent to these callbacks by Looper.</p>
 <p>Last but not least Handler is able not only to add messages to event queue but also to remove them. For such cases there are removeMessages methods, which can trigger removing unprocessed messages which met some criteria from MessageQueue.</p>
 <p>And basically that’s it about Handler. If you are confused — don’t worry, later in the post there will be examples, so hopefully everything will be more clear.</p>
-<p>Source code for Handler one can see <a href="https://cs.android.com/android/platform/superproject/&#43;/master:frameworks/base/core/java/android/os/Handler.java;bpv=0;bpt=1">here</a>.</p>
+<p>Source code for Handler one can see <a href="https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/os/Handler.java;bpv=0;bpt=1">here</a>.</p>
 <h3 id="handlerthread">HandlerThread</h3>
 <p>HandlerThread is just a thread which has event loop. That means that if you need Thread with Looper you don’t need to create it by yourself, you just can take HandlerThread.</p>
-<p>There is not much to talk here, you can look at source code <a href="https://cs.android.com/android/platform/superproject/&#43;/master:frameworks/base/core/java/android/os/HandlerThread.java;bpv=0;bpt=1">here </a>(it is less than 200 lines including javadoc).</p>
+<p>There is not much to talk here, you can look at source code <a href="https://cs.android.com/android/platform/superproject/+/master:frameworks/base/core/java/android/os/HandlerThread.java;bpv=0;bpt=1">here </a>(it is less than 200 lines including javadoc).</p>
 <h2 id="usage">Usage</h2>
 <p>Before going to examples, let’s have a quick recap on classes, what they do and how they are connected. If we need event loop inside some thread the basic structure will be the following:</p>
 <ol>
