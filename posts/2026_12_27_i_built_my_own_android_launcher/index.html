@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <title>I Built My Own Android Launcher for Free. What Does That Mean for Developers?</title>
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon-144-precompressed.png"/>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet"
+      href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/androidstudio.min.css">
+  <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js"></script>
+  <script>hljs.highlightAll();</script>
+  <script src="https://kit.fontawesome.com/6d5aec2882.js" crossorigin="anonymous"></script>
+
+  <script src="https://cdn.counter.dev/script.js" data-id="2d1779da-dc31-440f-8099-940355d12f4d" data-utcoffset="2"></script>
+  
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <link rel="me" href="https://androiddev.social/@krossovochkin" />
+
+  
+  <meta name="theme-color" content="#1e2327">
+</head>
+
+<body>
+
+<header>
+<nav>
+  <ul>
+    
+    <li class="menu-left"><a href="/about">About</a></li>
+    
+    <li class="menu-left"><a href="/">Posts</a></li>
+    
+    <li class="menu-left"><a href="/apps">Apps</a></li>
+    
+    
+    <li class="menu-right"><a rel="me" href="https://t.me/krossovochkin_newsletter" target="_blank"><i class="fa-brands fa-telegram fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://stackoverflow.com/users/1533933/krossovochkin" target="_blank"><i class="fa-brands fa-stack-overflow fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://linkedin.com/in/vasyadrobushkov" target="_blank"><i class="fa-brands fa-linkedin fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://facebook.com/vasya.drobushkov" target="_blank"><i class="fa-brands fa-facebook fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="/index.xml" target="_blank"><i class="fa-solid fa-rss fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://androiddev.social/@krossovochkin" target="_blank"><i class="fa-brands fa-mastodon fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://github.com/krossovochkin" target="_blank"><i class="fa-brands fa-github fa-l"></i></a></li>
+    
+  </ul>
+</nav>
+
+</header>
+
+<br/>
+
+
+<div class="meta">
+
+  
+    <h1><span class="title">I Built My Own Android Launcher for Free. What Does That Mean for Developers?</span></h1>
+  
+  
+    <h3>December 27, 2026</h3>
+  
+
+</div>
+
+<main>
+<p>This story started with an Android launcher. I had been using the same one for over a decade, having unlocked all its features back in the day with a one-time, lifetime payment.</p>
+<p>My setup is pretty basic: two home screen pages, two widgets, a number of my most used apps, a dock with the most important ones, and an app list organized into folders, with a top row for the apps I use most.</p>
+<p>The best thing about a custom launcher is that it is device-agnostic. Whether I had a Pixel, a Samsung, a Nokia or, as now, a Motorola, I stayed productive because the look and feel were always the same.</p>
+<h2 id="when-the-launcher-changed">When the launcher changed</h2>
+<p>For years there wasn’t much development, mostly support for new Android versions. That was totally fine: I had paid long ago and didn’t expect much.</p>
+<p>Recently something changed. A lot of new AI features appeared, with an additional payment system, no clear benefit and a bigger app as a downside. I started researching and found out that the original developer had sold the app long ago and is no longer even part of the team behind it. There are also privacy concerns about what data it collects and where that data goes.</p>
+<p>I got suspicious and started looking for alternatives. It turned out to be surprisingly hard to find anything comparable. The only launcher with somewhat similar features required a one-time payment or a subscription for basics such as folders. It reminded me of a to-do app that wanted money to enable notifications.</p>
+<p>I find this kind of thing embarrassing. Native launchers lacking folders is no reason to charge me for them. It is basic functionality. Still, everyone can set any price they want, and I can simply not pay.</p>
+<h2 id="building-my-own">Building my own</h2>
+<p>So that is what I did. But my old launcher’s new AI features, meant to set it up intelligently, gave me an idea: what if I used AI to build my own launcher, just for myself?</p>
+<p>And I did. It took two days in the free Claude chat with Sonnet 5.6 (medium), only because of usage limits. Claude’s actual working time was probably about 10 minutes.</p>
+<ol>
+<li>I wrote an initial prompt with 15 very high-level points describing the features I wanted: home screen pages, widget support, notification badges and so on.</li>
+<li>I asked for a zipped project and instructions for creating a GitHub repository from Termux.</li>
+<li>On GitHub, I got a workflow that built an APK I could download.</li>
+</ol>
+<p>The first result was insane. It was a working launcher. It wasn’t perfect, but everything was functionally in place, even deep links for making it the default launcher and granting notification access for badges.</p>
+<p>Then I exported the setup from my old launcher, asked Claude to add an import for that format, and boom: everything looked pretty much like before. After two more rounds of animation improvements and minor tweaks, it now looks about 80% like my old setup.</p>
+<p>So, instead of paying for an app without knowing what is inside, I have a personal launcher built by AI that:</p>
+<ul>
+<li>is easier to maintain, because I can focus on my own use cases, my own device and a single screen size</li>
+<li>cost me nothing</li>
+<li>I built from my phone, while on the go</li>
+<li>I can trust with my privacy, because I see the exact code and nobody can sneak anything into it</li>
+</ul>
+<h2 id="mixed-feelings">Mixed feelings</h2>
+<p>And yet I have mixed feelings, because I am a developer myself. People work, try to create something good and expect to be paid for their time and resources, only to find that anyone can build what they need in 10 minutes for free. Sure, I am experienced in app development, so maybe not everyone could do exactly the same.</p>
+<p>I thought about it for a long time, and here are my takeaways.</p>
+<p>Even before AI, I believed that a service in itself has no value, because at a high level it is easy to understand what it should look like. Imagine a marketplace. You could build the best website and backend, but you still need customers and suppliers: those who provide value and those who pay for it. The service just sits in between and produces no value of its own. People can sell goods offline, too. A service can drive growth or cut costs, but that is not the same as being the value.</p>
+<p>Or take a weather app. You can make the best one in the world, but without data it is useless. If you simply call a third-party API, the value is in the data it serves, or perhaps in some complex algorithm behind it, not in your app.</p>
+<p>A launcher is the same. It doesn’t really have any data: the icon layout is built by the user, not by an algorithm. Things like grid placement and drag and drop are either common or, again, driven by the user. A launcher is just a service, a tool, so in the age of AI it doesn’t have much value.</p>
+<p>AI just made this visible. Developing a service used to take a lot of time and money. Now it can be very cheap. Building a launcher on my own would have taken me weeks, because I would have had to learn a lot. And I don’t want to learn that: it doesn’t help my growth, my work or anything else. I don’t want to be an expert in Android launchers. I want to solve specific problems.</p>
+<p>I have other apps that lack functionality I need. I could ask their support for it, but it likely won’t be added if I’m the only one who wants it. So I can probably build it myself with the help of AI. I built the launcher on a free tier with a non-frontier model. If I want to make things great, I can spend some money on that too, get apps that work well for me and stop depending on companies that profit from selling my data to advertisers.</p>
+<h2 id="the-main-idea-value-is-what-survives">The main idea: value is what survives</h2>
+<p>What does this mean for companies and developers? Profit is where the value is. If your service doesn’t provide direct value, it can be abandoned. If it is just a wrapper or a client app, it risks being demolished by AI.</p>
+<p>Writing code is fast. Wiring things together is cheap. So we should concentrate on what brings value:</p>
+<ul>
+<li>data</li>
+<li>algorithms</li>
+<li>real-world goods</li>
+</ul>
+<p>A developer can survive only by providing algorithms for specific use cases, including algorithms that collect data. Developers can’t influence the physical world. They can’t fix your bathtub.</p>
+<p>Any service that was merely a proxy is almost dead. Services that try to bring AI inside can die too, if people figure out they can use AI to build what they need outside of them.</p>
+<p>Value comes from things that are difficult to do, and developing a service or an app was never one of them. The hard part was always understanding what problems people have and how to solve them. That is what we should look into.</p>
+<p>What an era to live in.</p>
+
+</main>
+
+
+<hr/>
+
+<footer>
+<nav>
+  <ul>
+    
+    <li class="menu-left"><a href="/about">About</a></li>
+    
+    <li class="menu-left"><a href="/">Posts</a></li>
+    
+    <li class="menu-left"><a href="/apps">Apps</a></li>
+    
+    
+    <li class="menu-right"><a rel="me" href="https://t.me/krossovochkin_newsletter" target="_blank"><i class="fa-brands fa-telegram fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://stackoverflow.com/users/1533933/krossovochkin" target="_blank"><i class="fa-brands fa-stack-overflow fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://linkedin.com/in/vasyadrobushkov" target="_blank"><i class="fa-brands fa-linkedin fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://facebook.com/vasya.drobushkov" target="_blank"><i class="fa-brands fa-facebook fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="/index.xml" target="_blank"><i class="fa-solid fa-rss fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://androiddev.social/@krossovochkin" target="_blank"><i class="fa-brands fa-mastodon fa-l"></i></a></li>
+    
+    <li class="menu-right"><a rel="me" href="https://github.com/krossovochkin" target="_blank"><i class="fa-brands fa-github fa-l"></i></a></li>
+    
+  </ul>
+</nav>
+
+</footer>
+
+
+</body>
+
+</html>

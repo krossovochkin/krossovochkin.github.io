@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 26 Apr 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://krossovochkin.com/tags/android/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>I Built My Own Android Launcher for Free. What Does That Mean for Developers?</title>
+				<link>https://krossovochkin.com/posts/2026_12_27_i_built_my_own_android_launcher/</link>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://krossovochkin.com/posts/2026_12_27_i_built_my_own_android_launcher/</guid>
+				<description>&lt;p&gt;This story started with an Android launcher. I had been using the same one for over a decade, having unlocked all its features back in the day with a one-time, lifetime payment.&lt;/p&gt;&#xA;&lt;p&gt;My setup is pretty basic: two home screen pages, two widgets, a number of my most used apps, a dock with the most important ones, and an app list organized into folders, with a top row for the apps I use most.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Android Development on Android: A Self-Contained Setup</title>
 				<link>https://krossovochkin.com/posts/2026_04_26_android_development_on_android/</link>
