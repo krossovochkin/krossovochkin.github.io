@@ -226,7 +226,7 @@ Some java version which uses Timer can look like this:</p>
 </span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="p">(</span><span class="n">timer</span> <span class="o">==</span> <span class="k">null</span><span class="p">)</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                <span class="n">timer</span> <span class="p">=</span> <span class="n">Timer</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl">                <span class="n">timer</span><span class="o">?.</span><span class="n">scheduleAtFixedRate</span><span class="p">(</span>
-</span></span><span class="line"><span class="cl">                    <span class="k">object</span> <span class="err">: </span><span class="nc">TimerTask</span><span class="p">()</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">                    <span class="k">object</span> <span class="p">:</span> <span class="n">TimerTask</span><span class="p">()</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                        <span class="k">override</span> <span class="k">fun</span> <span class="nf">run</span><span class="p">()</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">                            <span class="k">val</span> <span class="py">value</span> <span class="p">=</span> <span class="n">lastValue</span>
 </span></span><span class="line"><span class="cl">                            <span class="n">lastValue</span> <span class="p">=</span> <span class="k">null</span>

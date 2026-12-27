@@ -242,7 +242,7 @@ More info on the threading in the article:
 </span></span><span class="line"><span class="cl">    <span class="k">fun</span> <span class="nf">launch</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Disposable</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">private</span> <span class="k">const</span> <span class="k">val</span> <span class="py">TAG</span><span class="n">_SCOPE</span> <span class="p">=</span> <span class="s2">&#34;TAG_SCOPE&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="k">private</span> <span class="k">const</span> <span class="k">val</span> <span class="py">TAG_SCOPE</span> <span class="p">=</span> <span class="s2">&#34;TAG_SCOPE&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="k">val</span> <span class="py">MyViewModel</span><span class="p">.</span><span class="n">scope</span><span class="p">:</span> <span class="n">MyScope</span>
 </span></span><span class="line"><span class="cl">    <span class="k">get</span><span class="p">()</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">        <span class="k">val</span> <span class="py">scope</span> <span class="p">=</span> <span class="n">getObserver</span><span class="p">(</span><span class="n">TAG_SCOPE</span><span class="p">)</span> <span class="k">as</span><span class="p">?</span> <span class="n">MyScope</span>
@@ -250,7 +250,7 @@ More info on the threading in the article:
 </span></span><span class="line"><span class="cl">            <span class="k">return</span> <span class="n">scope</span>
 </span></span><span class="line"><span class="cl">        <span class="p">}</span>
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">        <span class="k">val</span> <span class="py">newScope</span> <span class="p">=</span> <span class="k">object</span> <span class="err">: </span><span class="nc">MyScope</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="k">val</span> <span class="py">newScope</span> <span class="p">=</span> <span class="k">object</span> <span class="p">:</span> <span class="n">MyScope</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">            <span class="k">val</span> <span class="py">compositeDisposable</span> <span class="p">=</span> <span class="n">CompositeDisposable</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">            <span class="k">override</span> <span class="k">fun</span> <span class="nf">launch</span><span class="p">(</span><span class="n">job</span><span class="p">:</span> <span class="n">Disposable</span><span class="p">)</span> <span class="p">{</span>
